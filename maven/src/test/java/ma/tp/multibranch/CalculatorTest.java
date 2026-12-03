@@ -33,4 +33,9 @@ class CalculatorTest {
     void divisionParZeroLeveUneException() {
         assertThrows(ArithmeticException.class, () -> calc.divide(1, 0));
     }
+
+    @Test
+    void modulo() {
+        assertEquals(2, calc.modulo(42, 5));
+    }
 }
